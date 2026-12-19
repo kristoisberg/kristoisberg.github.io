@@ -13,6 +13,8 @@ description = 'Technical writing on WAL of Text. Currently displaying SAMPLE ONL
 
 [params.footer]
 text = '''
+All prose on this blog has been written by a human the slow way. LLMs have been used to assist with ideation, conducting experiments, and reviewing the content.
+
 - [![Email](/icons/email.svg)](mailto:kristo.isberg@gmail.com "Email Kristo Isberg")
 - [![GitHub](/icons/github.svg)](https://github.com/kristoisberg "GitHub")
 - [![LinkedIn](/icons/linkedin.svg)](https://linkedin.com/in/kristoisberg/ "LinkedIn")

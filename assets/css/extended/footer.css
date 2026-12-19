@@ -22,11 +22,15 @@ body {
     margin: 0 auto;
 }
 
-.footer ul {
-    display: flex;
-    justify-content: center;
+.footer > p,
+.footer > ul {
     flex-basis: 100%;
     order: -1;
+}
+
+.footer > ul {
+    display: flex;
+    justify-content: center;
     margin: 0 0 0.5rem;
     list-style: none;
 }
